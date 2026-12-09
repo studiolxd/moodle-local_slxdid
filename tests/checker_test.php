@@ -27,12 +27,12 @@ namespace local_slxdid;
 use local_slxdid\local\checker;
 use PHPUnit\Framework\Attributes\CoversClass;
 
+#[CoversClass(checker::class)]
 /**
  * Tests for {@see \local_slxdid\local\checker}.
  *
  * @covers \local_slxdid\local\checker
  */
-#[CoversClass(checker::class)]
 final class checker_test extends \advanced_testcase {
     /** @var \stdClass Profile field holding the DNI/NIE. */
     private \stdClass $field;

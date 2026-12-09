@@ -26,12 +26,12 @@ namespace local_slxdid;
 
 use PHPUnit\Framework\Attributes\CoversFunction;
 
+#[CoversFunction('local_slxdid_validate_extend_signup_form')]
 /**
  * Tests for the signup form validation callback.
  *
  * @covers ::local_slxdid_validate_extend_signup_form
  */
-#[CoversFunction('local_slxdid_validate_extend_signup_form')]
 final class lib_test extends \advanced_testcase {
     #[\Override]
     public static function setUpBeforeClass(): void {

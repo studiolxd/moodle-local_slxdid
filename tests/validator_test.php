@@ -28,12 +28,12 @@ use local_slxdid\local\validator;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
 
+#[CoversClass(validator::class)]
 /**
  * Tests for {@see \local_slxdid\local\validator}.
  *
  * @covers \local_slxdid\local\validator
  */
-#[CoversClass(validator::class)]
 final class validator_test extends \advanced_testcase {
     /**
      * Normalisation cases.

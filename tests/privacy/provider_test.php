@@ -27,12 +27,12 @@ namespace local_slxdid\privacy;
 use core_privacy\local\metadata\null_provider;
 use PHPUnit\Framework\Attributes\CoversClass;
 
+#[CoversClass(provider::class)]
 /**
  * Tests for {@see \local_slxdid\privacy\provider}.
  *
  * @covers \local_slxdid\privacy\provider
  */
-#[CoversClass(provider::class)]
 final class provider_test extends \core_privacy\tests\provider_testcase {
     /**
      * The plugin declares that it stores no personal data, with an existing explanation string.

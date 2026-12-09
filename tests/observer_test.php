@@ -26,12 +26,12 @@ namespace local_slxdid;
 
 use PHPUnit\Framework\Attributes\CoversClass;
 
+#[CoversClass(observer::class)]
 /**
  * Tests for {@see \local_slxdid\observer}.
  *
  * @covers \local_slxdid\observer
  */
-#[CoversClass(observer::class)]
 final class observer_test extends \advanced_testcase {
     /** @var \stdClass Profile field holding the DNI/NIE. */
     private \stdClass $field;
